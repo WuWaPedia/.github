@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://wuwa.huijiwiki.com/wiki/首页"><img src="https://raw.githubusercontent.com/WuWaPedia/WuWaFontConverter/main/build/Wuwapedia.png" alt="鸣潮百科" width="400" /></a>
+<a href="https://wuwa.huijiwiki.com/wiki/首页"><img src="https://raw.githubusercontent.com/WuWaPedia/.github/refs/heads/main/profile/MCBK-Shurikenmaru.png" alt="鸣潮百科" width="400" /></a>
 
 **《[鸣潮百科](https://wuwa.huijiwiki.com)》协作组**<br>(_[WuWaPedia](https://wuwa.huijiwiki.com)_ Group)
 
